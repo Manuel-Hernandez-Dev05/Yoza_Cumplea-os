@@ -1,0 +1,59 @@
+.countdown {
+  padding: var(--space-xxl) var(--space-md);
+  text-align: center;
+  background: var(--color-background);
+}
+
+.countdown__title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 var(--space-lg);
+}
+
+.countdown__subtitle {
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.countdown__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  max-width: 24rem;
+  margin: 0 auto;
+}
+
+.countdown__item {
+  background: var(--color-surface);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.countdown__value {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: 1.2;
+}
+
+.countdown__unit {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.countdown--reached .countdown__title {
+  font-size: 2rem;
+  color: var(--color-primary);
+}
+
+.countdown--reached .countdown__subtitle {
+  margin-top: var(--space-sm);
+}

@@ -1,0 +1,32 @@
+.emotional-section {
+  padding: var(--space-xxl) var(--space-md);
+  background: linear-gradient(
+    180deg,
+    var(--color-surface-soft) 0%,
+    var(--color-background) 100%
+  );
+}
+
+.sections {
+  padding: var(--space-xl) var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.confetti-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+main {
+  position: relative;
+  z-index: 2;
+}

@@ -1,0 +1,59 @@
+/* Variables del tema (infrastructure) - Paleta pastel cálida */
+:root {
+  --color-primary: #f4a5c0;
+  --color-primary-light: #f8c5d8;
+  --color-primary-dark: #e88ba8;
+  --color-accent: #e6d5b8;
+  --color-accent-gold: #d4af37;
+  --color-background: #fef9f5;
+  --color-surface: #ffffff;
+  --color-surface-soft: #fffaf7;
+  --color-text: #5a4a42;
+  --color-text-muted: #8b7d6b;
+  --color-rose: #f4a5c0;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-xxl: 3rem;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --shadow-soft: 0 4px 20px rgba(244, 165, 192, 0.15);
+  --shadow-medium: 0 8px 30px rgba(244, 165, 192, 0.2);
+  --shadow-glow: 0 0 20px rgba(244, 165, 192, 0.3);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}

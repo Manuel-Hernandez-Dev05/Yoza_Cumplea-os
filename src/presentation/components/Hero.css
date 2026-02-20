@@ -1,0 +1,136 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    var(--color-background) 0%,
+    var(--color-surface-soft) 100%
+  );
+}
+
+.hero__content {
+  max-width: 32rem;
+  z-index: 2;
+}
+
+/* Animación de entrada suave */
+.hero__badge--animate {
+  animation: fadeSlideUp 1.2s ease-out;
+  animation-fill-mode: both;
+}
+
+.hero__title--animate {
+  animation: fadeSlideUp 1.2s ease-out 0.3s;
+  animation-fill-mode: both;
+}
+
+.hero__cta--animate {
+  animation: fadeSlideUp 1.2s ease-out 0.6s;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero__badge {
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--color-primary);
+  margin: 0 0 var(--space-lg);
+  font-family: var(--font-body);
+}
+
+.hero__title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-text);
+  margin: 0 0 var(--space-xl);
+}
+
+.hero__title-accent {
+  color: var(--color-primary);
+}
+
+.hero__cta {
+  display: inline-block;
+  padding: var(--space-md) var(--space-xl);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Pulso suave y glow */
+.hero__cta::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+}
+
+.hero__cta:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.hero__cta:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.hero__cta:active {
+  transform: translateY(0);
+}
+
+/* Animación de pulso suave */
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: var(--shadow-soft);
+  }
+  50% {
+    box-shadow: var(--shadow-glow);
+  }
+}
+
+.hero__cta {
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@media (min-width: 48rem) {
+  .hero__badge {
+    font-size: 1.125rem;
+  }
+}

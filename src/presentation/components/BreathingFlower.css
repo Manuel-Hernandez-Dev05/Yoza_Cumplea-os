@@ -1,0 +1,47 @@
+.breathing-flower {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-xl) 0;
+  position: relative;
+}
+
+.breathing-flower__petal {
+  font-size: 2rem;
+  animation: breathe 4s ease-in-out infinite;
+  filter: drop-shadow(0 2px 8px rgba(244, 165, 192, 0.3));
+}
+
+.breathing-flower__petal--1 {
+  animation-delay: 0s;
+}
+
+.breathing-flower__petal--2 {
+  animation-delay: 1.3s;
+  font-size: 2.5rem;
+}
+
+.breathing-flower__petal--3 {
+  animation-delay: 0.7s;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@media (min-width: 48rem) {
+  .breathing-flower__petal {
+    font-size: 3rem;
+  }
+
+  .breathing-flower__petal--2 {
+    font-size: 3.5rem;
+  }
+}

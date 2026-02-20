@@ -1,0 +1,28 @@
+.emotional-message {
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.emotional-message__line {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  line-height: 1.8;
+  color: var(--color-text);
+  margin: 0;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.emotional-message__line--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (min-width: 48rem) {
+  .emotional-message__line {
+    font-size: 1.5rem;
+  }
+}
